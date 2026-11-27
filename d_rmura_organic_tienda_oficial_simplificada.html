@@ -1,0 +1,1379 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DÉRMURA Organic — Alta Cosmética Botánica Artesanal</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        dermura: {
+                            linen: '#F6F1EA',
+                            jute: '#EDE5DA',
+                            kraft: '#D8C7B4',
+                            terracotta: '#B8867B',
+                            terracottaDark: '#9D6C61',
+                            earth: '#463529',
+                            olive: '#6B6259',
+                            obsidian: '#1C1B1A',
+                            border: '#DDD3C5'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-dermura-linen text-dermura-obsidian font-sans antialiased overflow-x-hidden selection:bg-dermura-terracotta selection:text-white">
+
+    <!-- CINTA SUPERIOR -->
+    <div class="bg-dermura-terracotta text-white text-[11px] sm:text-xs py-2 px-4 text-center font-medium tracking-wide">
+        Envíos a toda Colombia • Fórmulas artesanales con Vitamina E • Paga con ePayco, Addi o Sistecrédito
+    </div>
+
+    <!-- NAVEGACIÓN MINIMALISTA -->
+    <header class="sticky top-0 z-40 bg-dermura-linen/95 backdrop-blur-md border-b border-dermura-border">
+        <div class="w-full max-w-screen-2xl mx-auto px-6 sm:px-10 lg:px-16 h-16 sm:h-20 flex items-center justify-between gap-4">
+            <!-- Logo Oficial DÉRMURA Organic -->
+            <a href="#" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
+                <svg class="w-8 h-8 sm:w-9 sm:h-9 shrink-0" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M33.5 7C33.5 7 50 23.2 50 36.5C50 45.6 42.6 53 33.5 53C30.4 53 27.5 52.1 25 50.6" stroke="#B8867B" stroke-width="2.8" stroke-linecap="round"/>
+                    <path d="M18.5 22.5C18.5 22.5 14.5 32.5 16.5 41.2C18.5 49.9 26.8 52.5 26.8 52.5C26.8 52.5 31.5 45.8 30.2 36.8C28.9 27.8 18.5 22.5 18.5 22.5Z" stroke="#463529" stroke-width="2.8" stroke-linejoin="round"/>
+                    <path d="M21 31C23.5 36.5 24.8 42.5 25 48.5" stroke="#463529" stroke-width="2.2" stroke-linecap="round"/>
+                    <path d="M43.5 35.5C43.5 41.2 39.8 46.2 34.5 47.5" stroke="#B8867B" stroke-width="2.2" stroke-linecap="round"/>
+                </svg>
+                <div class="leading-none">
+                    <div class="font-serif text-xl sm:text-2xl font-bold tracking-[0.14em] text-dermura-obsidian flex items-center">
+                        <svg class="w-4 h-5 sm:w-5 sm:h-6 mr-0.5 inline-block" viewBox="0 0 24 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M4 3H11C17.2 3 21 7.5 21 14C21 20.5 17.2 25 11 25H4V3Z" stroke="#1C1B1A" stroke-width="2.3"/>
+                            <path d="M4 17.5C8.5 16.8 12.2 13.5 13.2 8.5" stroke="#B8867B" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                        <span>ÉRMURA</span>
+                    </div>
+                    <span class="block text-[9px] tracking-[0.34em] text-dermura-earth font-semibold mt-0.5">ORGANIC</span>
+                </div>
+            </a>
+
+            <!-- Navegación -->
+            <nav class="hidden md:flex items-center gap-8 text-base font-semibold text-dermura-earth">
+                <a href="#catalogo" class="hover:text-dermura-terracotta transition-colors">Jabones</a>
+                <a href="#mayoristas" class="hover:text-dermura-terracotta transition-colors">Mayoristas</a>
+            </nav>
+
+            <!-- Acciones -->
+            <div class="flex items-center gap-2.5">
+                <button onclick="toggleMobileNav()" aria-label="Menú" class="md:hidden p-2.5 rounded-full bg-dermura-jute border border-dermura-border text-dermura-earth">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+                    </svg>
+                </button>
+                <button onclick="toggleCart()" class="flex items-center gap-2 bg-dermura-obsidian hover:bg-dermura-earth text-white px-4 py-2.5 rounded-full text-xs sm:text-sm font-medium transition-all">
+                    <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                    </svg>
+                    <span class="hidden sm:inline">Carrito</span>
+                    <span id="cart-count" class="bg-dermura-terracotta text-white text-xs font-bold w-5 h-5 rounded-full flex items-center justify-center">0</span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Menú Móvil -->
+        <div id="mobile-nav" class="hidden md:hidden border-t border-dermura-border bg-dermura-linen px-4 py-3 space-y-1">
+            <a href="#catalogo" onclick="toggleMobileNav()" class="block py-2.5 px-3 rounded-xl text-base font-semibold text-dermura-earth hover:bg-dermura-jute">Jabones Faciales</a>
+            <a href="#mayoristas" onclick="toggleMobileNav()" class="block py-2.5 px-3 rounded-xl text-base font-semibold text-dermura-earth hover:bg-dermura-jute">Mayoristas</a>
+        </div>
+    </header>
+
+    <!-- BARRA DE CONFIANZA RÁPIDA -->
+    <div class="w-full bg-dermura-jute border-b border-dermura-border">
+        <div class="w-full max-w-screen-2xl mx-auto px-6 sm:px-10 lg:px-16 py-3 flex flex-wrap items-center justify-center gap-4 sm:gap-8 text-xs font-semibold text-dermura-earth">
+            <span class="flex items-center gap-1.5"><span class="text-dermura-terracotta">★★★★★</span> 4.9 · +800 pedidos</span>
+            <span class="hidden sm:block w-px h-4 bg-dermura-border"></span>
+            <span class="flex items-center gap-1.5">🌿 Sin parabenos · Cruelty-free</span>
+            <span class="hidden sm:block w-px h-4 bg-dermura-border"></span>
+            <span class="flex items-center gap-1.5">📦 Envío a toda Colombia</span>
+            <span class="hidden sm:block w-px h-4 bg-dermura-border"></span>
+            <span class="flex items-center gap-1.5">🧪 Vitamina E certificada</span>
+        </div>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="w-full min-h-[calc(100vh-120px)] flex items-center">
+        <div class="w-full max-w-screen-2xl mx-auto px-6 sm:px-10 lg:px-16 py-12 sm:py-16 lg:py-20 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+            <div class="space-y-6 text-center lg:text-left">
+                <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-dermura-jute border border-dermura-border text-xs font-semibold text-dermura-earth">
+                    <span class="w-2 h-2 rounded-full bg-dermura-terracotta"></span>
+                    Laboratorio Botánico Artesanal • Colombia
+                </span>
+                <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-dermura-obsidian leading-[1.08]">
+                    Tu piel es tu templo. Cuídala con pureza botánica.
+                </h1>
+                <p class="text-sm sm:text-base text-dermura-olive leading-relaxed max-w-lg mx-auto lg:mx-0">
+                    Tres fórmulas artesanales enriquecidas con Vitamina E para purificar, iluminar y calmar tu rostro. Elige tu jabón y su molde esculpido a mano.
+                </p>
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center lg:justify-start gap-3 pt-2">
+                    <a href="#catalogo" class="px-7 py-3.5 rounded-full bg-dermura-terracotta hover:bg-dermura-terracottaDark text-white font-semibold text-sm text-center transition-all">
+                        Explorar Jabones
+                    </a>
+                </div>
+            </div>
+
+            <!-- Vitrina Limpia de Fotos Reales -->
+            <div>
+                <div class="bg-dermura-jute/80 border border-dermura-border rounded-3xl p-5 sm:p-8">
+                    <div class="grid grid-cols-3 gap-4 sm:gap-5 items-end text-center">
+                        <a href="#catalogo" onclick="highlightSkinGoal('carbon')" class="group flex flex-col items-center p-2 rounded-2xl hover:bg-dermura-linen/60 transition-all">
+                            <div id="hero-soap-carbon" class="w-full aspect-[3/4] rounded-2xl overflow-hidden bg-[#23211F] border border-dermura-border/50 relative group-hover:scale-[1.03] transition-transform shadow-md">
+                                <img src="assets/productos/carbon-flor.jpg" alt="Jabón Real de Carbón Activado DÉRMURA" onerror="renderPhotoFallback(this, 'carbon', 'Flor', 'carbon-flor.jpg')" class="w-full h-full object-cover">
+                            </div>
+                            <span class="font-serif font-bold text-sm sm:text-base mt-2.5 text-dermura-obsidian">Carbón</span>
+                            <span class="text-[11px] text-dermura-olive">Purifica</span>
+                        </a>
+                        <a href="#catalogo" onclick="highlightSkinGoal('arroz')" class="group flex flex-col items-center -mx-1 p-2 rounded-2xl hover:bg-dermura-linen/60 transition-all">
+                            <div id="hero-soap-arroz" class="w-full aspect-[3/4] rounded-2xl overflow-hidden bg-[#EFE9DD] border-2 border-dermura-terracotta/60 relative group-hover:scale-[1.03] transition-transform shadow-lg scale-[1.06]">
+                                <img src="assets/productos/arroz-barra.jpg" alt="Jabón Real de Arroz Orgánico DÉRMURA" onerror="renderPhotoFallback(this, 'arroz', 'Barra', 'arroz-barra.jpg')" class="w-full h-full object-cover">
+                            </div>
+                            <span class="font-serif font-bold text-sm sm:text-base mt-2.5 text-dermura-obsidian">Arroz</span>
+                            <span class="text-[11px] text-dermura-olive">Ilumina</span>
+                        </a>
+                        <a href="#catalogo" onclick="highlightSkinGoal('avena')" class="group flex flex-col items-center p-2 rounded-2xl hover:bg-dermura-linen/60 transition-all">
+                            <div id="hero-soap-avena" class="w-full aspect-[3/4] rounded-2xl overflow-hidden bg-[#DFD2BC] border border-dermura-border/50 relative group-hover:scale-[1.03] transition-transform shadow-md">
+                                <img src="assets/productos/avena-flor.jpg" alt="Jabón Real de Avena & Miel DÉRMURA" onerror="renderPhotoFallback(this, 'avena', 'Flor', 'avena-flor.jpg')" class="w-full h-full object-cover">
+                            </div>
+                            <span class="font-serif font-bold text-sm sm:text-base mt-2.5 text-dermura-obsidian">Avena</span>
+                            <span class="text-[11px] text-dermura-olive">Nutre</span>
+                        </a>
+                    </div>
+                    <div class="mt-5 pt-4 border-t border-dermura-border flex items-center justify-between text-xs text-dermura-earth">
+                        <span>Fotografías reales de producción • 100g c/u</span>
+                        <span class="font-bold text-dermura-terracottaDark">$18.000 COP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- PASO 1: CATÁLOGO -->
+    <section id="catalogo" class="w-full py-14 sm:py-20 border-t border-dermura-border">
+        <!-- Encabezado + Filtro Rápido por Necesidad de Piel -->
+        <div class="w-full max-w-screen-2xl mx-auto px-6 sm:px-10 lg:px-16">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-dermura-terracottaDark">Paso 1 • Selección Individual</span>
+                <h2 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold text-dermura-obsidian mt-1">Nuestras Fórmulas</h2>
+            </div>
+
+            <!-- Selector de Categoría / Filtro de Piel -->
+            <div class="flex flex-wrap items-center gap-2">
+                <button id="tab-jabones" onclick="switchCategory('jabones')" class="px-4 py-2 rounded-full text-xs font-semibold bg-dermura-obsidian text-white transition-all">
+                    Jabones Faciales (3)
+                </button>
+                <button id="tab-capilar" onclick="switchCategory('capilar')" class="px-4 py-2 rounded-full text-xs font-semibold bg-dermura-jute text-dermura-earth border border-dermura-border hover:border-dermura-earth transition-all">
+                    🌿 Capilar • Pronto
+                </button>
+                <button id="tab-serums" onclick="switchCategory('serums')" class="px-4 py-2 rounded-full text-xs font-semibold bg-dermura-jute text-dermura-earth border border-dermura-border hover:border-dermura-earth transition-all">
+                    ✨ Sérums • Pronto
+                </button>
+            </div>
+        </div>
+
+        <!-- Barra Sutil de Guía Rápida (¿Qué busca tu piel?) -->
+        <div id="skin-guide-bar" class="mb-8 p-3 sm:p-4 rounded-2xl bg-dermura-jute/50 border border-dermura-border flex flex-wrap items-center justify-between gap-3">
+            <span class="text-xs font-semibold text-dermura-earth">¿Cuál necesita tu piel hoy?</span>
+            <div class="flex flex-wrap gap-2">
+                <button onclick="highlightSkinGoal('all')" class="guide-pill px-3 py-1.5 rounded-full text-xs font-medium bg-dermura-obsidian text-white transition-all" data-goal="all">Ver todos</button>
+                <button onclick="highlightSkinGoal('carbon')" class="guide-pill px-3 py-1.5 rounded-full text-xs font-medium bg-dermura-linen text-dermura-earth border border-dermura-border hover:border-dermura-earth transition-all" data-goal="carbon">Control Grasa & Poros</button>
+                <button onclick="highlightSkinGoal('arroz')" class="guide-pill px-3 py-1.5 rounded-full text-xs font-medium bg-dermura-linen text-dermura-earth border border-dermura-border hover:border-dermura-earth transition-all" data-goal="arroz">Manchas & Luminosidad</button>
+                <button onclick="highlightSkinGoal('avena')" class="guide-pill px-3 py-1.5 rounded-full text-xs font-medium bg-dermura-linen text-dermura-earth border border-dermura-border hover:border-dermura-earth transition-all" data-goal="avena">Piel Sensible & Seca</button>
+            </div>
+        </div>
+
+        <!-- GRID LIMPIO DE PRODUCTOS -->
+        <div id="view-jabones" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 lg:gap-8">
+
+            <!-- CARD 1: CARBÓN -->
+            <article id="card-carbon" class="product-card bg-white/70 border border-dermura-border rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300">
+                <div>
+                    <div class="aspect-[4/3] bg-[#23211F] relative flex flex-col items-center justify-center overflow-hidden">
+                        <span class="absolute top-4 left-4 z-10 bg-black/50 backdrop-blur-xs text-white text-[11px] font-medium px-3 py-1 rounded-full">Piel Grasa</span>
+                        <button onclick="openIngredients('carbon')" title="Ver ficha de ingredientes" class="absolute top-4 right-4 z-10 w-8 h-8 rounded-full bg-black/50 hover:bg-black/70 text-white text-xs font-serif italic flex items-center justify-center transition-colors">i</button>
+                        <div id="preview-carbon" class="w-full h-full flex items-center justify-center transition-all duration-300"></div>
+                        <span id="label-carbon" class="absolute bottom-3 left-3 z-10 bg-black/55 backdrop-blur-xs text-[11px] text-white/90 px-2.5 py-1 rounded-full">Molde: Flor Botánica • 100g</span>
+                    </div>
+
+                    <div class="p-6 space-y-5">
+                        <div class="flex items-baseline justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif text-2xl font-bold text-dermura-obsidian">Carbón Activado</h3>
+                                <p class="text-xs text-dermura-olive mt-1">Limpieza profunda y control de brillo.</p>
+                            </div>
+                            <span class="font-bold text-lg text-dermura-obsidian">$18.000</span>
+                        </div>
+
+                        <!-- Selector Limpio de Molde -->
+                        <div class="pt-3 border-t border-dermura-border/60">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider text-dermura-earth">Molde artesanal</span>
+                                <button onclick="openIngredients('carbon')" class="text-[11px] text-dermura-terracottaDark font-semibold hover:underline">Ingredientes +</button>
+                            </div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button onclick="selectShape('carbon', 'Flor')" class="shape-carbon py-2 rounded-xl text-xs font-semibold bg-dermura-obsidian text-white transition-all">Flor</button>
+                                <button onclick="selectShape('carbon', 'Barra')" class="shape-carbon py-2 rounded-xl text-xs font-semibold bg-dermura-jute/70 text-dermura-earth hover:bg-dermura-jute transition-all">Barra</button>
+                                <button onclick="selectShape('carbon', 'Óvalo')" class="shape-carbon py-2 rounded-xl text-xs font-semibold bg-dermura-jute/70 text-dermura-earth hover:bg-dermura-jute transition-all">Óvalo</button>
+                            </div>
+                        </div>
+
+                        <!-- Reseñas acordeón -->
+                        <div class="pt-3 border-t border-dermura-border/60">
+                            <button onclick="toggleReviews('carbon')" class="w-full flex items-center justify-between text-[11px] font-semibold text-dermura-earth hover:text-dermura-terracottaDark transition-colors">
+                                <span class="flex items-center gap-1.5"><span class="text-dermura-terracotta">★★★★★</span> 4.9 · Ver reseñas (8)</span>
+                                <span id="reviews-icon-carbon" class="text-base transition-transform">+</span>
+                            </button>
+                            <div id="reviews-carbon" class="hidden mt-3 space-y-2.5">
+                                <div class="bg-dermura-jute/60 rounded-xl p-3 space-y-1">
+                                    <p class="text-xs text-dermura-obsidian italic leading-relaxed">"Mis poros se ven más cerrados desde la primera semana. El molde de flor es precioso."</p>
+                                    <span class="text-[10px] text-dermura-olive">Valentina R. • Bogotá • Piel mixta</span>
+                                </div>
+                                <div class="bg-dermura-jute/60 rounded-xl p-3 space-y-1">
+                                    <p class="text-xs text-dermura-obsidian italic leading-relaxed">"Controla el brillo sin resecar. Lo uso cada mañana y mi piel se siente limpia de verdad."</p>
+                                    <span class="text-[10px] text-dermura-olive">Andrés M. • Medellín • Piel grasa</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-6 pb-6">
+                    <button id="add-carbon" onclick="addToCart('Jabón de Carbón Activado (Flor)', 18000, 'carbon', 'Flor')" class="w-full py-3.5 rounded-xl bg-dermura-terracotta hover:bg-dermura-terracottaDark text-white font-semibold text-sm transition-colors">
+                        Agregar • $18.000
+                    </button>
+                </div>
+            </article>
+
+            <!-- CARD 2: ARROZ -->
+            <article id="card-arroz" class="product-card bg-white/70 border border-dermura-border rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300">
+                <div>
+                    <div class="aspect-[4/3] bg-[#EFE9DD] relative flex flex-col items-center justify-center overflow-hidden border-b border-dermura-border/60">
+                        <span class="absolute top-4 left-4 z-10 bg-dermura-linen/90 backdrop-blur-xs text-dermura-earth border border-dermura-border text-[11px] font-medium px-3 py-1 rounded-full">Luminosidad</span>
+                        <button onclick="openIngredients('arroz')" title="Ver ficha de ingredientes" class="absolute top-4 right-4 z-10 w-8 h-8 rounded-full bg-dermura-linen/90 hover:bg-white text-dermura-earth border border-dermura-border text-xs font-serif italic flex items-center justify-center transition-colors">i</button>
+                        <div id="preview-arroz" class="w-full h-full flex items-center justify-center transition-all duration-300"></div>
+                        <span id="label-arroz" class="absolute bottom-3 left-3 z-10 bg-dermura-linen/90 backdrop-blur-xs border border-dermura-border text-[11px] text-dermura-earth px-2.5 py-1 rounded-full">Molde: Flor Botánica • 100g</span>
+                    </div>
+
+                    <div class="p-6 space-y-5">
+                        <div class="flex items-baseline justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif text-2xl font-bold text-dermura-obsidian">Arroz Orgánico</h3>
+                                <p class="text-xs text-dermura-olive mt-1">Unifica el tono y aporta efecto porcelana.</p>
+                            </div>
+                            <span class="font-bold text-lg text-dermura-obsidian">$18.000</span>
+                        </div>
+
+                        <div class="pt-3 border-t border-dermura-border/60">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider text-dermura-earth">Molde artesanal</span>
+                                <button onclick="openIngredients('arroz')" class="text-[11px] text-dermura-terracottaDark font-semibold hover:underline">Ingredientes +</button>
+                            </div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button onclick="selectShape('arroz', 'Flor')" class="shape-arroz py-2 rounded-xl text-xs font-semibold bg-dermura-obsidian text-white transition-all">Flor</button>
+                                <button onclick="selectShape('arroz', 'Barra')" class="shape-arroz py-2 rounded-xl text-xs font-semibold bg-dermura-jute/70 text-dermura-earth hover:bg-dermura-jute transition-all">Barra</button>
+                                <button onclick="selectShape('arroz', 'Óvalo')" class="shape-arroz py-2 rounded-xl text-xs font-semibold bg-dermura-jute/70 text-dermura-earth hover:bg-dermura-jute transition-all">Óvalo</button>
+                            </div>
+                        </div>
+
+                        <!-- Reseñas acordeón -->
+                        <div class="pt-3 border-t border-dermura-border/60">
+                            <button onclick="toggleReviews('arroz')" class="w-full flex items-center justify-between text-[11px] font-semibold text-dermura-earth hover:text-dermura-terracottaDark transition-colors">
+                                <span class="flex items-center gap-1.5"><span class="text-dermura-terracotta">★★★★★</span> 5.0 · Ver reseñas (6)</span>
+                                <span id="reviews-icon-arroz" class="text-base transition-transform">+</span>
+                            </button>
+                            <div id="reviews-arroz" class="hidden mt-3 space-y-2.5">
+                                <div class="bg-dermura-jute/60 rounded-xl p-3 space-y-1">
+                                    <p class="text-xs text-dermura-obsidian italic leading-relaxed">"Compré la bolsa de yute como regalo y quedó hermosa. La tarjeta personalizada fue el detalle que más gustó."</p>
+                                    <span class="text-[10px] text-dermura-olive">Camila M. • Medellín • Regalo</span>
+                                </div>
+                                <div class="bg-dermura-jute/60 rounded-xl p-3 space-y-1">
+                                    <p class="text-xs text-dermura-obsidian italic leading-relaxed">"Mi tono de piel se ve más uniforme. Llevo 3 semanas usándolo y ya no uso base todos los días."</p>
+                                    <span class="text-[10px] text-dermura-olive">Paola V. • Cali • Piel con manchas</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-6 pb-6">
+                    <button id="add-arroz" onclick="addToCart('Jabón de Arroz Orgánico (Flor)', 18000, 'arroz', 'Flor')" class="w-full py-3.5 rounded-xl bg-dermura-terracotta hover:bg-dermura-terracottaDark text-white font-semibold text-sm transition-colors">
+                        Agregar • $18.000
+                    </button>
+                </div>
+            </article>
+
+            <!-- CARD 3: AVENA -->
+            <article id="card-avena" class="product-card bg-white/70 border border-dermura-border rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300 md:col-span-2 lg:col-span-1">
+                <div>
+                    <div class="aspect-[4/3] bg-[#DFD2BC] relative flex flex-col items-center justify-center overflow-hidden border-b border-dermura-border/60">
+                        <span class="absolute top-4 left-4 z-10 bg-dermura-linen/90 backdrop-blur-xs text-dermura-earth border border-dermura-border text-[11px] font-medium px-3 py-1 rounded-full">Piel Sensible</span>
+                        <button onclick="openIngredients('avena')" title="Ver ficha de ingredientes" class="absolute top-4 right-4 z-10 w-8 h-8 rounded-full bg-dermura-linen/90 hover:bg-white text-dermura-earth border border-dermura-border text-xs font-serif italic flex items-center justify-center transition-colors">i</button>
+                        <div id="preview-avena" class="w-full h-full flex items-center justify-center transition-all duration-300"></div>
+                        <span id="label-avena" class="absolute bottom-3 left-3 z-10 bg-dermura-linen/90 backdrop-blur-xs border border-dermura-border text-[11px] text-dermura-earth px-2.5 py-1 rounded-full">Molde: Flor Botánica • 100g</span>
+                    </div>
+
+                    <div class="p-6 space-y-5">
+                        <div class="flex items-baseline justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif text-2xl font-bold text-dermura-obsidian">Avena & Miel</h3>
+                                <p class="text-xs text-dermura-olive mt-1">Calma, hidrata y protege pieles delicadas.</p>
+                            </div>
+                            <span class="font-bold text-lg text-dermura-obsidian">$18.000</span>
+                        </div>
+
+                        <div class="pt-3 border-t border-dermura-border/60">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider text-dermura-earth">Molde artesanal</span>
+                                <button onclick="openIngredients('avena')" class="text-[11px] text-dermura-terracottaDark font-semibold hover:underline">Ingredientes +</button>
+                            </div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button onclick="selectShape('avena', 'Flor')" class="shape-avena py-2 rounded-xl text-xs font-semibold bg-dermura-obsidian text-white transition-all">Flor</button>
+                                <button onclick="selectShape('avena', 'Barra')" class="shape-avena py-2 rounded-xl text-xs font-semibold bg-dermura-jute/70 text-dermura-earth hover:bg-dermura-jute transition-all">Barra</button>
+                                <button onclick="selectShape('avena', 'Óvalo')" class="shape-avena py-2 rounded-xl text-xs font-semibold bg-dermura-jute/70 text-dermura-earth hover:bg-dermura-jute transition-all">Óvalo</button>
+                            </div>
+                        </div>
+
+                        <!-- Reseñas acordeón -->
+                        <div class="pt-3 border-t border-dermura-border/60">
+                            <button onclick="toggleReviews('avena')" class="w-full flex items-center justify-between text-[11px] font-semibold text-dermura-earth hover:text-dermura-terracottaDark transition-colors">
+                                <span class="flex items-center gap-1.5"><span class="text-dermura-terracotta">★★★★★</span> 4.8 · Ver reseñas (11)</span>
+                                <span id="reviews-icon-avena" class="text-base">+</span>
+                            </button>
+                            <div id="reviews-avena" class="hidden mt-3 space-y-2.5">
+                                <div class="bg-dermura-jute/60 rounded-xl p-3 space-y-1">
+                                    <p class="text-xs text-dermura-obsidian italic leading-relaxed">"Tengo piel sensible y es lo mejor que he probado. Sin irritación, sin resequedad. Ya pedí el segundo."</p>
+                                    <span class="text-[10px] text-dermura-olive">Laura P. • Cali • Piel sensible</span>
+                                </div>
+                                <div class="bg-dermura-jute/60 rounded-xl p-3 space-y-1">
+                                    <p class="text-xs text-dermura-obsidian italic leading-relaxed">"Huele delicioso y deja la piel suave todo el día. Lo recomiendo para pieles secas."</p>
+                                    <span class="text-[10px] text-dermura-olive">María F. • Bogotá • Piel seca</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="px-6 pb-6">
+                    <button id="add-avena" onclick="addToCart('Jabón de Avena & Miel (Flor)', 18000, 'avena', 'Flor')" class="w-full py-3.5 rounded-xl bg-dermura-terracotta hover:bg-dermura-terracottaDark text-white font-semibold text-sm transition-colors">
+                        Agregar • $18.000
+                    </button>
+                </div>
+            </article>
+        </div>
+
+        <!-- PAGINACIÓN -->
+        <div id="pagination-bar" class="mt-10 flex items-center justify-between gap-4">
+            <span id="pagination-info" class="text-xs text-dermura-olive"></span>
+            <div class="flex items-center gap-2">
+                <button id="btn-prev" onclick="changePage(-1)" class="w-9 h-9 rounded-full border border-dermura-border bg-white text-dermura-earth text-sm font-bold hover:bg-dermura-jute transition-colors disabled:opacity-30 disabled:cursor-not-allowed">←</button>
+                <div id="pagination-numbers" class="flex items-center gap-1"></div>
+                <button id="btn-next" onclick="changePage(1)" class="w-9 h-9 rounded-full border border-dermura-border bg-white text-dermura-earth text-sm font-bold hover:bg-dermura-jute transition-colors disabled:opacity-30 disabled:cursor-not-allowed">→</button>
+            </div>
+        </div>
+
+        <!-- VISTA PRÓXIMAMENTE (Capilar & Sérums) -->
+        <div id="view-coming-soon" class="hidden bg-dermura-jute/70 border border-dermura-border rounded-3xl p-8 sm:p-14 text-center max-w-2xl mx-auto space-y-4">
+            <span class="inline-block px-3.5 py-1 rounded-full bg-dermura-terracotta/15 text-dermura-terracottaDark text-xs font-bold uppercase tracking-widest">En Desarrollo</span>
+            <h3 id="coming-title" class="font-serif text-3xl sm:text-4xl font-bold text-dermura-obsidian">Línea Capilar Botánica</h3>
+            <p id="coming-desc" class="text-sm text-dermura-olive leading-relaxed">Estamos formulando nuestra línea de shampoos sólidos y líquidos con los mismos estándares orgánicos y Vitamina E.</p>
+            <button onclick="switchCategory('jabones')" class="mt-2 px-6 py-3 rounded-full bg-dermura-obsidian text-white text-xs font-semibold">Volver a Jabones Disponibles</button>
+        </div>
+        </div><!-- end max-w-screen-2xl -->
+    </section>
+
+
+    <!-- GALERÍA DE PRESENTACIÓN REAL (UNBOXING & BOLSAS DE YUTE) -->
+    <section class="w-full py-12 border-t border-dermura-border">
+        <div class="w-full max-w-screen-2xl mx-auto px-6 sm:px-10 lg:px-16">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-2 mb-6">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-dermura-terracottaDark">Presentación Real</span>
+                <h2 class="font-serif text-2xl sm:text-3xl font-bold text-dermura-obsidian">Así llega tu pedido a casa</h2>
+            </div>
+            <span class="text-xs text-dermura-olive">Empaque protector sellado • Bolsa de yute reutilizable • Tarjeta artesanal</span>
+        </div>
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-5">
+            <div class="aspect-square rounded-2xl overflow-hidden border border-dermura-border bg-dermura-jute relative">
+                <img src="assets/productos/unboxing-avena.jpg" alt="Jabones reales de Avena con tarjeta y bolsa de yute" onerror="renderPhotoFallback(this, 'avena', 'Flor', 'unboxing-avena.jpg')" class="w-full h-full object-cover">
+                <span class="absolute bottom-2.5 left-2.5 bg-dermura-linen/90 text-dermura-earth text-[10px] font-semibold px-2.5 py-1 rounded-full">Línea Avena & Tarjeta</span>
+            </div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-dermura-border bg-dermura-jute relative">
+                <img src="assets/productos/unboxing-carbon.jpg" alt="Jabones reales de Carbón Activado con bolsa de yute" onerror="renderPhotoFallback(this, 'carbon', 'Flor', 'unboxing-carbon.jpg')" class="w-full h-full object-cover">
+                <span class="absolute bottom-2.5 left-2.5 bg-black/60 text-white text-[10px] font-semibold px-2.5 py-1 rounded-full">Línea Carbón Activado</span>
+            </div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-dermura-border bg-dermura-jute relative">
+                <img src="assets/productos/unboxing-arroz.jpg" alt="Jabones reales de Arroz Orgánico" onerror="renderPhotoFallback(this, 'arroz', 'Barra', 'unboxing-arroz.jpg')" class="w-full h-full object-cover">
+                <span class="absolute bottom-2.5 left-2.5 bg-dermura-linen/90 text-dermura-earth text-[10px] font-semibold px-2.5 py-1 rounded-full">Línea Arroz Orgánico</span>
+            </div>
+            <div class="aspect-square rounded-2xl overflow-hidden border border-dermura-border bg-dermura-jute relative">
+                <img src="assets/productos/unboxing-surtido.jpg" alt="Variedad de moldes y bolsas de yute DÉRMURA Organic" onerror="renderPhotoFallback(this, 'avena', 'Barra', 'unboxing-surtido.jpg')" class="w-full h-full object-cover">
+                <span class="absolute bottom-2.5 left-2.5 bg-dermura-linen/90 text-dermura-earth text-[10px] font-semibold px-2.5 py-1 rounded-full">Bolsas de Yute Oficiales</span>
+            </div>
+        </div>
+        </div><!-- end max-w-screen-2xl -->
+    </section>
+
+    <!-- PASO 3: VENTAS AL POR MAYOR EN FORMATO COMPARATIVO LIMPIO -->
+    <section id="mayoristas" class="w-full bg-dermura-jute py-12 sm:py-16 border-t border-dermura-border">
+        <div class="w-full max-w-screen-2xl mx-auto px-6 sm:px-10 lg:px-16">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-dermura-terracottaDark">Paso 3 • Negocios & Spas</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-dermura-obsidian mt-1">Packs Mayoristas</h2>
+            </div>
+            <p class="text-xs sm:text-sm text-dermura-olive max-w-md">Precios con descuento aplicado al instante. Paga en línea con tarjeta, PSE, efectivo o crédito.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- Pack 12 -->
+            <div class="bg-white/70 border border-dermura-border rounded-2xl p-6 flex flex-col justify-between">
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="font-serif text-2xl font-bold text-dermura-obsidian">Caja x12</span>
+                        <span class="text-xs font-bold text-dermura-terracottaDark bg-dermura-jute px-2.5 py-1 rounded-full">-15% DCTO</span>
+                    </div>
+                    <p class="text-xs text-dermura-olive">4 Carbón + 4 Arroz + 4 Avena con etiquetas y bolsas incluidas.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-dermura-border flex items-center justify-between">
+                    <div>
+                        <span class="block font-bold text-lg text-dermura-obsidian">$183.600</span>
+                        <span class="text-[11px] text-dermura-olive">$15.300 por unidad</span>
+                    </div>
+                    <button onclick="addToCart('Pack Mayorista x12 Jabones Surtidos', 183600, 'avena', 'Barra')" class="px-4 py-2.5 rounded-xl bg-dermura-obsidian hover:bg-dermura-earth text-white text-xs font-semibold transition-colors">
+                        Agregar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pack 24 -->
+            <div class="bg-dermura-jute border-2 border-dermura-terracotta rounded-2xl p-6 flex flex-col justify-between relative">
+                <span class="absolute -top-3 right-5 bg-dermura-terracotta text-white text-[10px] font-bold px-3 py-0.5 rounded-full uppercase">Recomendado</span>
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="font-serif text-2xl font-bold text-dermura-obsidian">Caja x24</span>
+                        <span class="text-xs font-bold text-dermura-terracottaDark bg-white px-2.5 py-1 rounded-full">-22% DCTO</span>
+                    </div>
+                    <p class="text-xs text-dermura-olive">24 unidades surtidas en moldes mixtos + 8 bolsas de yute de regalo.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-dermura-border flex items-center justify-between">
+                    <div>
+                        <span class="block font-bold text-lg text-dermura-obsidian">$336.900</span>
+                        <span class="text-[11px] text-dermura-olive">$14.037 por unidad</span>
+                    </div>
+                    <button onclick="addToCart('Pack Mayorista x24 Jabones Surtidos', 336900, 'carbon', 'Flor')" class="px-4 py-2.5 rounded-xl bg-dermura-terracotta hover:bg-dermura-terracottaDark text-white text-xs font-semibold transition-colors">
+                        Agregar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Pack 50 -->
+            <div class="bg-white/70 border border-dermura-border rounded-2xl p-6 flex flex-col justify-between">
+                <div class="space-y-2">
+                    <div class="flex items-center justify-between">
+                        <span class="font-serif text-2xl font-bold text-dermura-obsidian">Caja x50</span>
+                        <span class="text-xs font-bold text-dermura-terracottaDark bg-dermura-jute px-2.5 py-1 rounded-full">-30% DCTO</span>
+                    </div>
+                    <p class="text-xs text-dermura-olive">Lote distribuidor de 50 jabones + 15 bolsas de yute y material de marca.</p>
+                </div>
+                <div class="mt-6 pt-4 border-t border-dermura-border flex items-center justify-between">
+                    <div>
+                        <span class="block font-bold text-lg text-dermura-obsidian">$630.000</span>
+                        <span class="text-[11px] text-dermura-olive">$12.600 por unidad</span>
+                    </div>
+                    <button onclick="addToCart('Pack Mayorista x50 Jabones Surtidos', 630000, 'arroz', 'Óvalo')" class="px-4 py-2.5 rounded-xl bg-dermura-obsidian hover:bg-dermura-earth text-white text-xs font-semibold transition-colors">
+                        Agregar
+                    </button>
+                </div>
+            </div>
+        </div>
+        </div><!-- end max-w-screen-2xl -->
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-dermura-obsidian text-dermura-linen/80">
+        <div class="w-full max-w-screen-2xl mx-auto px-6 sm:px-10 lg:px-16 py-12 sm:py-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
+                <!-- Marca -->
+                <div class="lg:col-span-2 space-y-4">
+                    <span class="font-serif text-2xl font-bold tracking-[0.16em] text-white block">DÉRMURA ORGANIC</span>
+                    <p class="text-xs text-dermura-linen/60 leading-relaxed max-w-xs">Alta cosmética botánica artesanal elaborada con amor en Colombia. Fórmulas con Vitamina E para pieles que merecen lo mejor.</p>
+                    <div class="flex items-center gap-3 pt-1">
+                        <a href="https://instagram.com/dermura.organic" target="_blank" class="w-9 h-9 rounded-full bg-white/10 hover:bg-dermura-terracotta flex items-center justify-center transition-colors">
+                            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="https://wa.me/573000000000" target="_blank" class="w-9 h-9 rounded-full bg-white/10 hover:bg-emerald-600 flex items-center justify-center transition-colors">
+                            <svg class="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Links rápidos -->
+                <div class="space-y-3">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-dermura-linen/40 block">Tienda</span>
+                    <nav class="space-y-2">
+                        <a href="#catalogo" class="block text-xs text-dermura-linen/70 hover:text-white transition-colors">Jabones Faciales</a>
+                        <a href="#mayoristas" class="block text-xs text-dermura-linen/70 hover:text-white transition-colors">Packs Mayoristas</a>
+                    </nav>
+                </div>
+
+                <!-- Contacto -->
+                <div class="space-y-3">
+                    <span class="text-xs font-bold uppercase tracking-[0.2em] text-dermura-linen/40 block">Contacto</span>
+                    <div class="space-y-2">
+                        <a href="https://wa.me/573000000000" target="_blank" class="flex items-center gap-2 text-xs text-dermura-linen/70 hover:text-white transition-colors">
+                            <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                            WhatsApp
+                        </a>
+                        <a href="https://instagram.com/dermura.organic" target="_blank" class="flex items-center gap-2 text-xs text-dermura-linen/70 hover:text-white transition-colors">
+                            <svg class="w-3.5 h-3.5 shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            @dermura.organic
+                        </a>
+                        <a href="mailto:hola@dermura.co" class="flex items-center gap-2 text-xs text-dermura-linen/70 hover:text-white transition-colors">
+                            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+                            hola@dermura.co
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Barra inferior -->
+            <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4">
+                <div class="flex flex-wrap gap-2 text-[11px] font-semibold">
+                    <span class="px-3 py-1.5 rounded-lg bg-white/10 text-white">ePayco</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-white/10 text-white">PSE</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-white/10 text-white">Efecty / Baloto</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-white/10 text-white">Addi</span>
+                    <span class="px-3 py-1.5 rounded-lg bg-white/10 text-white">Sistecrédito</span>
+                </div>
+                <p class="text-[11px] text-dermura-linen/40">© 2025 DÉRMURA Organic • Hecho con ♥ en Colombia</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE INGREDIENTES -->
+    <div id="ingredients-modal" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-xs flex items-center justify-center p-4">
+        <div class="bg-dermura-linen border border-dermura-border rounded-3xl max-w-md w-full p-5 sm:p-7 space-y-4 shadow-xl max-h-[90vh] overflow-y-auto">
+            <div class="flex items-center justify-between gap-3">
+                <h3 id="modal-title" class="font-serif text-2xl font-bold text-dermura-obsidian"></h3>
+                <button onclick="closeIngredients()" class="w-9 h-9 rounded-full bg-dermura-jute flex items-center justify-center text-sm font-bold shrink-0">✕</button>
+            </div>
+            <p id="modal-desc" class="text-xs sm:text-sm text-dermura-olive leading-relaxed"></p>
+            <div class="bg-dermura-jute rounded-2xl p-4 space-y-2 text-xs">
+                <span class="font-bold uppercase tracking-wider text-dermura-earth block">Activos Botánicos & Vitamina E:</span>
+                <p id="modal-actives" class="text-dermura-obsidian leading-relaxed"></p>
+            </div>
+            <div class="text-xs text-dermura-olive">
+                <strong>Modo de uso:</strong> Humedece el rostro, frota el jabón entre tus manos hasta crear espuma cremosa, masajea suavemente por 30 segundos y enjuaga con agua fresca.
+            </div>
+        </div>
+    </div>
+
+    <!-- CARRITO LATERAL Y CHECKOUT INTEGRADO (100% ancho en móvil, panel lateral en tablet/PC) -->
+    <div id="cart-drawer" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-xs flex justify-end">
+        <div class="bg-dermura-linen w-full sm:max-w-md h-full flex flex-col justify-between shadow-2xl sm:border-l border-dermura-border">
+            <!-- Cabecera Carrito -->
+            <div class="p-4 sm:p-5 border-b border-dermura-border flex items-center justify-between bg-dermura-jute/50">
+                <div>
+                    <h3 id="drawer-title" class="font-serif text-xl sm:text-2xl font-bold text-dermura-obsidian">Tu Carrito</h3>
+                    <p id="shipping-bar-text" class="text-xs text-dermura-terracottaDark font-medium mt-0.5">Agrega $50.000 para envío gratis</p>
+                </div>
+                <button onclick="toggleCart()" class="w-9 h-9 rounded-full bg-dermura-linen border border-dermura-border flex items-center justify-center text-sm font-bold shrink-0">✕</button>
+            </div>
+
+            <!-- PASO 1: LISTA DE PRODUCTOS -->
+            <div id="step-cart" class="flex-1 overflow-y-auto p-4 sm:p-5 space-y-3">
+                <div id="cart-items-list" class="space-y-3"></div>
+            </div>
+
+            <!-- PASO 2: FORMULARIO DE ENVÍO Y PASARELAS -->
+            <div id="step-checkout" class="hidden flex-1 overflow-y-auto p-4 sm:p-5 space-y-4">
+                <button onclick="backToCartStep()" class="text-xs font-semibold text-dermura-earth hover:underline py-1">← Volver al carrito</button>
+
+                <div class="space-y-3">
+                    <span class="text-xs font-bold uppercase tracking-wider text-dermura-earth block">1. Datos de Envío en Colombia</span>
+                    <input id="chk-name" type="text" placeholder="Nombre completo" class="w-full px-3.5 py-3 rounded-xl bg-white border border-dermura-border text-sm">
+                    <div class="grid grid-cols-1 xs:grid-cols-2 gap-2.5">
+                        <input id="chk-city" type="text" placeholder="Ciudad / Depto" class="w-full px-3.5 py-3 rounded-xl bg-white border border-dermura-border text-sm">
+                        <input id="chk-phone" type="tel" placeholder="Celular" class="w-full px-3.5 py-3 rounded-xl bg-white border border-dermura-border text-sm">
+                    </div>
+                    <input id="chk-address" type="text" placeholder="Dirección completa y barrio" class="w-full px-3.5 py-3 rounded-xl bg-white border border-dermura-border text-sm">
+                </div>
+
+                <div class="space-y-2.5 pt-2">
+                    <span class="text-xs font-bold uppercase tracking-wider text-dermura-earth block">2. Medio de Pago en Línea</span>
+
+                    <!-- Opción ePayco -->
+                    <div onclick="selectGateway('epayco')" id="gw-epayco" class="p-3.5 rounded-2xl border-2 border-dermura-terracotta bg-white cursor-pointer space-y-2.5">
+                        <div class="flex flex-wrap items-center justify-between gap-1">
+                            <span class="font-bold text-sm text-dermura-obsidian">ePayco (Pago Inmediato)</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-dermura-jute text-dermura-earth">Tarjeta • PSE • Efectivo</span>
+                        </div>
+                        <div id="epayco-suboptions" class="grid grid-cols-3 gap-1.5 pt-1">
+                            <button type="button" onclick="event.stopPropagation(); selectEpaycoSub('Tarjeta Crédito/Débito')" class="ep-sub px-2 py-2 rounded-lg text-[11px] font-semibold bg-dermura-obsidian text-white">Tarjeta</button>
+                            <button type="button" onclick="event.stopPropagation(); selectEpaycoSub('PSE Bancos')" class="ep-sub px-2 py-2 rounded-lg text-[11px] font-semibold bg-dermura-jute text-dermura-earth">PSE</button>
+                            <button type="button" onclick="event.stopPropagation(); selectEpaycoSub('Efecty / Baloto')" class="ep-sub px-2 py-2 rounded-lg text-[11px] font-semibold bg-dermura-jute text-dermura-earth">Efectivo</button>
+                        </div>
+                        <div id="epayco-extra" class="text-[11px] text-dermura-olive">
+                            Acepta Visa, Mastercard, American Express y Diners.
+                        </div>
+                    </div>
+
+                    <!-- Opción Addi -->
+                    <div onclick="selectGateway('addi')" id="gw-addi" class="p-3.5 rounded-2xl border border-dermura-border bg-white cursor-pointer">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-bold text-sm text-dermura-obsidian">Addi — Paga a Cuotas</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-100 text-emerald-800 shrink-0">0% Interés</span>
+                        </div>
+                        <p id="addi-installment-text" class="text-[11px] text-dermura-olive mt-1">3 cuotas sin interés con tu cédula y WhatsApp.</p>
+                    </div>
+
+                    <!-- Opción Sistecrédito -->
+                    <div onclick="selectGateway('sistecredito')" id="gw-sistecredito" class="p-3.5 rounded-2xl border border-dermura-border bg-white cursor-pointer">
+                        <div class="flex items-center justify-between gap-2">
+                            <span class="font-bold text-sm text-dermura-obsidian">Sistecrédito</span>
+                            <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-dermura-jute text-dermura-earth shrink-0">Cupo Digital</span>
+                        </div>
+                        <p class="text-[11px] text-dermura-olive mt-1">Difiere tu compra al instante con tu cupo aprobado.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PASO 3: CONFIRMACIÓN DE PEDIDO -->
+            <div id="step-success" class="hidden flex-1 overflow-y-auto p-6 flex flex-col items-center justify-center text-center space-y-4">
+                <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-2xl font-bold">✓</div>
+                <h4 class="font-serif text-3xl font-bold text-dermura-obsidian">¡Pedido Confirmado!</h4>
+                <p id="success-summary" class="text-xs sm:text-sm text-dermura-olive leading-relaxed"></p>
+                <div id="success-pin-box" class="hidden w-full bg-dermura-jute border border-dermura-border rounded-2xl p-4 text-xs"></div>
+                <button onclick="resetAfterOrder()" class="mt-2 px-6 py-3 rounded-full bg-dermura-obsidian text-white text-xs font-semibold">Seguir explorando DÉRMURA</button>
+            </div>
+
+            <!-- PIE DEL CARRITO -->
+            <div id="cart-footer" class="p-4 sm:p-5 border-t border-dermura-border bg-dermura-jute/50 space-y-3">
+                <div class="flex items-center justify-between text-sm">
+                    <span class="text-dermura-olive">Total a pagar:</span>
+                    <span id="cart-total" class="font-serif text-2xl font-bold text-dermura-obsidian">$0 COP</span>
+                </div>
+                <button id="btn-checkout-action" onclick="goToCheckoutStep()" class="w-full py-3.5 rounded-xl bg-dermura-terracotta hover:bg-dermura-terracottaDark text-white font-semibold text-sm transition-colors">
+                    Continuar al Pago
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFICACIÓN FLOTANTE (TOAST) -->
+    <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-dermura-obsidian text-white text-xs font-medium px-5 py-3 rounded-full shadow-lg max-w-[90vw] text-center"></div>
+
+    <script>
+        function toggleMobileNav() {
+            document.getElementById('mobile-nav').classList.toggle('hidden');
+        }
+
+        function toggleReviews(key) {
+            const panel = document.getElementById(`reviews-${key}`);
+            const icon = document.getElementById(`reviews-icon-${key}`);
+            const isHidden = panel.classList.contains('hidden');
+            panel.classList.toggle('hidden');
+            icon.textContent = isHidden ? '−' : '+';
+        }
+
+        // =============================================
+        // SISTEMA DE PAGINACIÓN
+        // =============================================
+        // Cada producto es un objeto. Agrega aquí todos tus productos.
+        // La página mostrará 10 por página automáticamente.
+        const PRODUCTS_PER_PAGE = 10;
+        let currentPage = 1;
+        let currentCategory = 'jabones';
+
+        const allProducts = [
+            { id: 'carbon',  name: 'Carbón Activado',   desc: 'Limpieza profunda y control de brillo.',          price: 18000, tag: 'Piel Grasa',    bg: '#23211F', dark: true,  key: 'carbon', reviews: { rating: '4.9', count: 8,  items: [{ text: 'Mis poros se ven más cerrados desde la primera semana. El molde de flor es precioso.', author: 'Valentina R. • Bogotá • Piel mixta' }, { text: 'Controla el brillo sin resecar. Lo uso cada mañana y mi piel se siente limpia de verdad.', author: 'Andrés M. • Medellín • Piel grasa' }] } },
+            { id: 'arroz',   name: 'Arroz Orgánico',     desc: 'Unifica el tono y aporta efecto porcelana.',      price: 18000, tag: 'Luminosidad',  bg: '#EFE9DD', dark: false, key: 'arroz', reviews: { rating: '5.0', count: 6,  items: [{ text: 'Mi tono de piel se ve más uniforme. Llevo 3 semanas usándolo y ya no uso base todos los días.', author: 'Paola V. • Cali • Piel con manchas' }, { text: 'Compré la bolsa de yute como regalo y quedó hermosa.', author: 'Camila M. • Medellín • Regalo' }] } },
+            { id: 'avena',   name: 'Avena & Miel',        desc: 'Calma, hidrata y protege pieles delicadas.',      price: 18000, tag: 'Piel Sensible', bg: '#DFD2BC', dark: false, key: 'avena', reviews: { rating: '4.8', count: 11, items: [{ text: 'Tengo piel sensible y es lo mejor que he probado. Sin irritación, sin resequedad.', author: 'Laura P. • Cali • Piel sensible' }, { text: 'Huele delicioso y deja la piel suave todo el día.', author: 'María F. • Bogotá • Piel seca' }] } },
+            // --- Agrega aquí más productos con el mismo formato ---
+            // { id: 'rosa', name: 'Rosa & Vitamina C', desc: '...', price: 20000, tag: 'Antiedad', bg: '#F2D4D0', dark: false, key: 'rosa', reviews: { rating: '4.9', count: 4, items: [] } },
+        ];
+
+        function getProductsForCategory(cat) {
+            if (cat !== 'jabones') return [];
+            return allProducts;
+        }
+
+        function renderProductGrid() {
+            const products = getProductsForCategory(currentCategory);
+            const total = products.length;
+            const totalPages = Math.ceil(total / PRODUCTS_PER_PAGE);
+            const start = (currentPage - 1) * PRODUCTS_PER_PAGE;
+            const pageProducts = products.slice(start, start + PRODUCTS_PER_PAGE);
+
+            const grid = document.getElementById('view-jabones');
+            grid.innerHTML = pageProducts.map(p => buildProductCard(p)).join('');
+
+            // Inicializar previews de fotos en las cards recién renderizadas
+            pageProducts.forEach(p => {
+                const preview = document.getElementById(`preview-${p.id}`);
+                if (preview) preview.innerHTML = getProductMediaHTML(p.key, currentShapes[p.key] || 'Flor', false);
+            });
+
+            renderPaginationBar(total, totalPages);
+        }
+
+        function buildProductCard(p) {
+            const shape = currentShapes[p.key] || 'Flor';
+            const tagBg  = p.dark ? 'bg-black/50 text-white' : 'bg-dermura-linen/90 text-dermura-earth border border-dermura-border';
+            const iBg    = p.dark ? 'bg-black/50 hover:bg-black/70 text-white' : 'bg-dermura-linen/90 hover:bg-white text-dermura-earth border border-dermura-border';
+            const lblBg  = p.dark ? 'bg-black/55 text-white/90' : 'bg-dermura-linen/90 text-dermura-earth border border-dermura-border';
+            const photoSrc = (realProductPhotos[p.key] && realProductPhotos[p.key][shape]) || '';
+            const reviewItems = p.reviews.items.map(r => `
+                <div class="bg-dermura-jute/60 rounded-xl p-3 space-y-1">
+                    <p class="text-xs text-dermura-obsidian italic leading-relaxed">&ldquo;${r.text}&rdquo;</p>
+                    <span class="text-[10px] text-dermura-olive">${r.author}</span>
+                </div>`).join('');
+
+            return `
+            <article id="card-${p.id}" class="product-card bg-white/70 border border-dermura-border rounded-3xl overflow-hidden flex flex-col justify-between transition-all duration-300">
+                <div>
+                    <div class="aspect-[4/3] relative flex flex-col items-center justify-center overflow-hidden" style="background:${p.bg}">
+                        <span class="absolute top-4 left-4 z-10 ${tagBg} text-[11px] font-medium px-3 py-1 rounded-full">${p.tag}</span>
+                        <button onclick="openIngredients('${p.id}')" class="absolute top-4 right-4 z-10 w-8 h-8 rounded-full ${iBg} text-xs font-serif italic flex items-center justify-center transition-colors">i</button>
+                        <div id="preview-${p.id}" class="w-full h-full flex items-center justify-center transition-all duration-300">
+                            <img src="${photoSrc}" alt="${p.name}" onerror="renderPhotoFallback(this,'${p.key}','${shape}','${photoSrc.split('/').pop()}')" class="w-full h-full object-cover">
+                        </div>
+                        <span id="label-${p.id}" class="absolute bottom-3 left-3 z-10 ${lblBg} text-[11px] px-2.5 py-1 rounded-full">Molde: Flor Botánica • 100g</span>
+                    </div>
+                    <div class="p-6 space-y-5">
+                        <div class="flex items-baseline justify-between gap-2">
+                            <div>
+                                <h3 class="font-serif text-2xl font-bold text-dermura-obsidian">${p.name}</h3>
+                                <p class="text-xs text-dermura-olive mt-1">${p.desc}</p>
+                            </div>
+                            <span class="font-bold text-lg text-dermura-obsidian">$${p.price.toLocaleString('es-CO')}</span>
+                        </div>
+                        <div class="pt-3 border-t border-dermura-border/60">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[11px] font-semibold uppercase tracking-wider text-dermura-earth">Molde artesanal</span>
+                                <button onclick="openIngredients('${p.id}')" class="text-[11px] text-dermura-terracottaDark font-semibold hover:underline">Ingredientes +</button>
+                            </div>
+                            <div class="grid grid-cols-3 gap-2">
+                                <button onclick="selectShape('${p.id}','Flor')" class="shape-${p.id} py-2 rounded-xl text-xs font-semibold bg-dermura-obsidian text-white transition-all">Flor</button>
+                                <button onclick="selectShape('${p.id}','Barra')" class="shape-${p.id} py-2 rounded-xl text-xs font-semibold bg-dermura-jute/70 text-dermura-earth hover:bg-dermura-jute transition-all">Barra</button>
+                                <button onclick="selectShape('${p.id}','Óvalo')" class="shape-${p.id} py-2 rounded-xl text-xs font-semibold bg-dermura-jute/70 text-dermura-earth hover:bg-dermura-jute transition-all">Óvalo</button>
+                            </div>
+                        </div>
+                        <div class="pt-3 border-t border-dermura-border/60">
+                            <button onclick="toggleReviews('${p.id}')" class="w-full flex items-center justify-between text-[11px] font-semibold text-dermura-earth hover:text-dermura-terracottaDark transition-colors">
+                                <span class="flex items-center gap-1.5"><span class="text-dermura-terracotta">★★★★★</span> ${p.reviews.rating} · Ver reseñas (${p.reviews.count})</span>
+                                <span id="reviews-icon-${p.id}" class="text-base">+</span>
+                            </button>
+                            <div id="reviews-${p.id}" class="hidden mt-3 space-y-2.5">${reviewItems}</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="px-6 pb-6">
+                    <button id="add-${p.id}" onclick="addToCart('${p.name} (${shape})', ${p.price}, '${p.key}', '${shape}')" class="w-full py-3.5 rounded-xl bg-dermura-terracotta hover:bg-dermura-terracottaDark text-white font-semibold text-sm transition-colors">
+                        Agregar • $${p.price.toLocaleString('es-CO')}
+                    </button>
+                </div>
+            </article>`;
+        }
+
+        function renderPaginationBar(total, totalPages) {
+            const bar = document.getElementById('pagination-bar');
+            const info = document.getElementById('pagination-info');
+            const numbers = document.getElementById('pagination-numbers');
+            const btnPrev = document.getElementById('btn-prev');
+            const btnNext = document.getElementById('btn-next');
+
+            if (total <= PRODUCTS_PER_PAGE) { bar.classList.add('hidden'); return; }
+            bar.classList.remove('hidden');
+
+            const start = (currentPage - 1) * PRODUCTS_PER_PAGE + 1;
+            const end = Math.min(currentPage * PRODUCTS_PER_PAGE, total);
+            info.textContent = `Mostrando ${start}–${end} de ${total} productos`;
+
+            btnPrev.disabled = currentPage === 1;
+            btnNext.disabled = currentPage === totalPages;
+
+            numbers.innerHTML = Array.from({ length: totalPages }, (_, i) => i + 1).map(n => `
+                <button onclick="goToPage(${n})" class="w-9 h-9 rounded-full text-xs font-bold transition-colors ${
+                    n === currentPage
+                        ? 'bg-dermura-obsidian text-white'
+                        : 'border border-dermura-border bg-white text-dermura-earth hover:bg-dermura-jute'
+                }">${n}</button>
+            `).join('');
+        }
+
+        function changePage(delta) {
+            const products = getProductsForCategory(currentCategory);
+            const totalPages = Math.ceil(products.length / PRODUCTS_PER_PAGE);
+            currentPage = Math.max(1, Math.min(currentPage + delta, totalPages));
+            renderProductGrid();
+            document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        function goToPage(n) {
+            currentPage = n;
+            renderProductGrid();
+            document.getElementById('catalogo').scrollIntoView({ behavior: 'smooth', block: 'start' });
+        }
+
+        // Mapa de fotografías reales por fórmula y molde (coloca tus fotos recortadas en assets/productos/)
+        const realProductPhotos = {
+            carbon: {
+                'Flor': 'assets/productos/carbon-flor.jpg',
+                'Barra': 'assets/productos/carbon-barra.jpg',
+                'Óvalo': 'assets/productos/carbon-ovalo.jpg'
+            },
+            arroz: {
+                'Flor': 'assets/productos/arroz-flor.jpg',
+                'Barra': 'assets/productos/arroz-barra.jpg',
+                'Óvalo': 'assets/productos/arroz-ovalo.jpg'
+            },
+            avena: {
+                'Flor': 'assets/productos/avena-flor.jpg',
+                'Barra': 'assets/productos/avena-barra.jpg',
+                'Óvalo': 'assets/productos/avena-ovalo.jpg'
+            }
+        };
+
+        // 1. Renderizador SVG Artesanal de Moldes (Respaldo visual mientras cargas las fotos reales)
+        let svgCounter = 0;
+        function getSoapMoldSVG(key, shape, small = false) {
+            svgCounter++;
+            const uid = `${key}-${shape.replace(/[^a-zA-Z]/g, '')}-${svgCounter}`;
+            const sizeClass = small ? 'w-12 h-12' : 'w-32 h-32 sm:w-36 sm:h-36';
+
+            const palettes = {
+                carbon: { base: '#2B2927', light: '#474440', dark: '#141312', speckle: '#6B6762' },
+                arroz:  { base: '#F4EFE4', light: '#FFFFFF', dark: '#D6CEBE', speckle: '#E2DAC9' },
+                avena:  { base: '#DFC9A4', light: '#F2E4C9', dark: '#B89B6E', speckle: '#9E7F52' }
+            };
+            const p = palettes[key] || palettes.avena;
+
+            const centerSeal = small ? `
+                <circle cx="80" cy="80" r="18" fill="#E3C4B8" stroke="#9D6C61" stroke-width="1.5"/>
+                <path d="M80 71C80 71 86 77 86 82C86 85.3 83.3 88 80 88C76.7 88 74 85.3 74 82C74 77 80 71 80 71Z" fill="#9D6C61"/>
+            ` : `
+                <g filter="url(#shadow-${uid})">
+                    <circle cx="80" cy="80" r="24" fill="#E6C7BB" stroke="#B8867B" stroke-width="1.2"/>
+                    <path d="M80 65C80 65 88 73 88 79.5C88 84 84.4 87.5 80 87.5C75.6 87.5 72 84 72 79.5C72 73 80 65 80 65Z" stroke="#6E453B" stroke-width="1.6" fill="none"/>
+                    <text x="80" y="95" text-anchor="middle" font-family="serif" font-size="6.2" font-weight="bold" letter-spacing="1.2" fill="#463529">DÉRMURA</text>
+                </g>
+            `;
+
+            const textureDots = key === 'avena' ? `
+                <ellipse cx="48" cy="52" rx="3" ry="1.8" transform="rotate(25 48 52)" fill="${p.speckle}" opacity="0.65"/>
+                <ellipse cx="112" cy="56" rx="3.2" ry="1.6" transform="rotate(-18 112 56)" fill="${p.speckle}" opacity="0.65"/>
+                <ellipse cx="52" cy="108" rx="2.8" ry="1.7" transform="rotate(-35 52 108)" fill="${p.speckle}" opacity="0.65"/>
+                <ellipse cx="108" cy="105" rx="3.1" ry="1.8" transform="rotate(40 108 105)" fill="${p.speckle}" opacity="0.65"/>
+            ` : key === 'carbon' ? `
+                <circle cx="50" cy="54" r="1.4" fill="${p.speckle}" opacity="0.5"/>
+                <circle cx="110" cy="58" r="1.6" fill="${p.speckle}" opacity="0.5"/>
+                <circle cx="54" cy="106" r="1.3" fill="${p.speckle}" opacity="0.5"/>
+                <circle cx="106" cy="104" r="1.5" fill="${p.speckle}" opacity="0.5"/>
+            ` : '';
+
+            let moldBody = '';
+            if (shape === 'Flor') {
+                const outerAngles = [0, 45, 90, 135, 180, 225, 270, 315];
+                const innerAngles = [22.5, 67.5, 112.5, 157.5, 202.5, 247.5, 292.5, 337.5];
+                const outerPetals = outerAngles.map(deg => `
+                    <g transform="rotate(${deg} 80 80)">
+                        <path d="M80 14 C97 14, 102 42, 80 68 C58 42, 63 14, 80 14 Z" fill="url(#grad-${uid})" stroke="${p.dark}" stroke-width="1"/>
+                    </g>
+                `).join('');
+                const innerPetals = innerAngles.map(deg => `
+                    <g transform="rotate(${deg} 80 80)">
+                        <path d="M80 26 C93 26, 96 48, 80 70 C64 48, 67 26, 80 26 Z" fill="url(#grad-inner-${uid})" stroke="${p.dark}" stroke-width="0.9"/>
+                    </g>
+                `).join('');
+                moldBody = `<g filter="url(#shadow-${uid})">${outerPetals}${innerPetals}</g>`;
+            } else if (shape === 'Barra') {
+                moldBody = `
+                    <g filter="url(#shadow-${uid})">
+                        <rect x="24" y="34" width="112" height="92" rx="16" fill="url(#grad-${uid})" stroke="${p.dark}" stroke-width="1.3"/>
+                        <rect x="30" y="40" width="100" height="80" rx="12" fill="none" stroke="${p.light}" stroke-width="1" opacity="0.55"/>
+                        <path d="M42 52 C52 46, 62 54, 56 64 C48 62, 42 58, 42 52 Z" fill="${p.dark}" opacity="0.22"/>
+                        <path d="M118 108 C108 114, 98 106, 104 96 C112 98, 118 102, 118 108 Z" fill="${p.dark}" opacity="0.22"/>
+                    </g>
+                `;
+            } else {
+                moldBody = `
+                    <g filter="url(#shadow-${uid})">
+                        <ellipse cx="80" cy="80" rx="58" ry="44" fill="url(#grad-${uid})" stroke="${p.dark}" stroke-width="1.3"/>
+                        <ellipse cx="80" cy="78" rx="51" ry="37" fill="none" stroke="${p.light}" stroke-width="1" opacity="0.5"/>
+                    </g>
+                `;
+            }
+
+            return `
+                <svg class="${sizeClass} mx-auto select-none" viewBox="0 0 160 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <linearGradient id="grad-${uid}" x1="25" y1="20" x2="135" y2="140" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="${p.light}"/>
+                            <stop offset="52%" stop-color="${p.base}"/>
+                            <stop offset="100%" stop-color="${p.dark}"/>
+                        </linearGradient>
+                        <linearGradient id="grad-inner-${uid}" x1="40" y1="30" x2="120" y2="130" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="${p.light}"/>
+                            <stop offset="65%" stop-color="${p.base}"/>
+                            <stop offset="100%" stop-color="${p.dark}"/>
+                        </linearGradient>
+                        <filter id="shadow-${uid}" x="-15%" y="-15%" width="130%" height="135%">
+                            <feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#1C1B1A" flood-opacity="0.22"/>
+                        </filter>
+                    </defs>
+                    ${moldBody}
+                    ${textureDots}
+                    ${centerSeal}
+                </svg>
+            `;
+        }
+
+        // Respaldo elegante si el archivo local aún no se ha copiado a la carpeta
+        function renderPhotoFallback(imgEl, key, shape, expectedFile) {
+            const parent = imgEl.parentElement;
+            if (!parent) return;
+            parent.innerHTML = `
+                <div class="w-full h-full flex flex-col items-center justify-center p-4">
+                    ${getSoapMoldSVG(key, shape, false)}
+                    <span class="mt-2 px-2.5 py-0.5 rounded-full bg-black/45 text-white/90 text-[10px] font-mono tracking-tight">Foto: ${expectedFile}</span>
+                </div>
+            `;
+        }
+
+        function getProductMediaHTML(key, shape, small = false) {
+            const photoUrl = (realProductPhotos[key] && realProductPhotos[key][shape]) || '';
+            const fileName = photoUrl.split('/').pop();
+            if (small) {
+                return `
+                    <div class="w-12 h-12 rounded-xl overflow-hidden bg-dermura-jute border border-dermura-border flex items-center justify-center shrink-0">
+                        <img src="${photoUrl}" alt="${key} ${shape}" onerror="this.parentElement.innerHTML = getSoapMoldSVG('${key}', '${shape}', true)" class="w-full h-full object-cover">
+                    </div>
+                `;
+            }
+            return `<img src="${photoUrl}" alt="Jabón real ${key} molde ${shape}" onerror="renderPhotoFallback(this, '${key}', '${shape}', '${fileName}')" class="w-full h-full object-cover">`;
+        }
+
+        const currentShapes = { carbon: 'Flor', arroz: 'Flor', avena: 'Flor' };
+        const productNames = {
+            carbon: 'Jabón de Carbón Activado',
+            arroz: 'Jabón de Arroz Orgánico',
+            avena: 'Jabón de Avena & Miel'
+        };
+        const shortNames = { carbon: 'Carbón', arroz: 'Arroz', avena: 'Avena' };
+
+        function renderAllSoapPreviews() {
+            ['carbon', 'arroz', 'avena'].forEach(key => {
+                const preview = document.getElementById(`preview-${key}`);
+                if (preview) {
+                    preview.innerHTML = getProductMediaHTML(key, currentShapes[key], false);
+                }
+            });
+        }
+
+        // 2. Cambio de molde en tarjeta con transición visual de fotografía real
+        function selectShape(key, shape) {
+            currentShapes[key] = shape;
+            const fullNames = { 'Flor': 'Flor Botánica', 'Barra': 'Barra Rectangular', 'Óvalo': 'Óvalo Clásico' };
+            document.getElementById(`label-${key}`).textContent = `Molde: ${fullNames[shape]} • 100g`;
+
+            const container = document.getElementById(`preview-${key}`);
+            container.style.opacity = '0.6';
+            setTimeout(() => {
+                container.innerHTML = getProductMediaHTML(key, shape, false);
+                container.style.opacity = '1';
+            }, 100);
+
+            document.querySelectorAll(`.shape-${key}`).forEach(btn => {
+                if (btn.textContent.trim() === shape) {
+                    btn.className = `shape-${key} py-2 rounded-xl text-xs font-semibold bg-dermura-obsidian text-white transition-all`;
+                } else {
+                    btn.className = `shape-${key} py-2 rounded-xl text-xs font-semibold bg-dermura-jute/70 text-dermura-earth hover:bg-dermura-jute transition-all`;
+                }
+            });
+
+            const addBtn = document.getElementById(`add-${key}`);
+            addBtn.setAttribute('onclick', `addToCart('${productNames[key]} (${shape})', 18000, '${key}', '${shape}')`);
+            renderKitSlots();
+        }
+
+        // 3. Guía Rápida por Tipo de Piel
+        function highlightSkinGoal(goal) {
+            switchCategory('jabones');
+            document.querySelectorAll('.guide-pill').forEach(btn => {
+                if (btn.dataset.goal === goal) {
+                    btn.className = 'guide-pill px-3 py-1.5 rounded-full text-xs font-medium bg-dermura-obsidian text-white transition-all';
+                } else {
+                    btn.className = 'guide-pill px-3 py-1.5 rounded-full text-xs font-medium bg-dermura-linen text-dermura-earth border border-dermura-border hover:border-dermura-earth transition-all';
+                }
+            });
+
+            ['carbon', 'arroz', 'avena'].forEach(k => {
+                const card = document.getElementById(`card-${k}`);
+                if (goal === 'all' || goal === k) {
+                    card.classList.remove('opacity-45', 'scale-[0.98]');
+                    if (goal === k) card.classList.add('ring-2', 'ring-dermura-terracotta');
+                    else card.classList.remove('ring-2', 'ring-dermura-terracotta');
+                } else {
+                    card.classList.add('opacity-45', 'scale-[0.98]');
+                    card.classList.remove('ring-2', 'ring-dermura-terracotta');
+                }
+            });
+        }
+
+        // 4. Pestañas de Categorías Futuras
+        function switchCategory(cat) {
+            currentCategory = cat;
+            currentPage = 1;
+            const viewJabones = document.getElementById('view-jabones');
+            const viewSoon = document.getElementById('view-coming-soon');
+            const guideBar = document.getElementById('skin-guide-bar');
+            const tabs = {
+                jabones: document.getElementById('tab-jabones'),
+                capilar: document.getElementById('tab-capilar'),
+                serums: document.getElementById('tab-serums')
+            };
+
+            Object.entries(tabs).forEach(([key, el]) => {
+                if (key === cat) {
+                    el.className = 'px-4 py-2 rounded-full text-xs font-semibold bg-dermura-obsidian text-white transition-all';
+                } else {
+                    el.className = 'px-4 py-2 rounded-full text-xs font-semibold bg-dermura-jute text-dermura-earth border border-dermura-border hover:border-dermura-earth transition-all';
+                }
+            });
+
+            if (cat === 'jabones') {
+                viewJabones.classList.remove('hidden');
+                guideBar.classList.remove('hidden');
+                viewSoon.classList.add('hidden');
+                renderProductGrid();
+            } else {
+                viewJabones.classList.add('hidden');
+                guideBar.classList.add('hidden');
+                viewSoon.classList.remove('hidden');
+                if (cat === 'capilar') {
+                    document.getElementById('coming-title').textContent = 'Línea Capilar Botánica (Shampoo)';
+                    document.getElementById('coming-desc').textContent = 'Próximamente: Shampoos sólidos y líquidos formulados con extractos naturales y Vitamina E para fortalecer y dar brillo sin sulfatos.';
+                } else {
+                    document.getElementById('coming-title').textContent = 'Sérums & Tónicos Faciales';
+                    document.getElementById('coming-desc').textContent = 'Próximamente: Concentrados botánicos ligeros para complementar tu limpieza diaria con hidratación profunda.';
+                }
+            }
+        }
+
+        // 5. Modal de Ingredientes
+        const ingredientData = {
+            carbon: {
+                title: 'Carbón Activado & Vitamina E',
+                desc: 'Ideal para pieles mixtas a grasas o expuestas a contaminación urbana. Absorbe impurezas sin resecar la barrera natural.',
+                actives: 'Glicerina vegetal pura, Carbón activado de cáscara de coco, Vitamina E (Tocoferol), Aceite esencial de árbol de té.'
+            },
+            arroz: {
+                title: 'Arroz Orgánico & Vitamina E',
+                desc: 'Fórmula iluminadora suave que ayuda a atenuar manchas superficiales y deja una textura aterciopelada.',
+                actives: 'Glicerina vegetal pura, Harina y leche de arroz orgánico, Vitamina E (Tocoferol), Extracto botánico suavizante.'
+            },
+            avena: {
+                title: 'Avena en Hojuelas, Miel & Vitamina E',
+                desc: 'Nutrición calmante diseñada para pieles sensibles, secas o con tendencia a enrojecimiento.',
+                actives: 'Glicerina vegetal pura, Avena coloidal y en hojuelas, Miel pura de abejas, Vitamina E (Tocoferol).'
+            }
+        };
+
+        function openIngredients(key) {
+            const data = ingredientData[key];
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-desc').textContent = data.desc;
+            document.getElementById('modal-actives').textContent = data.actives;
+            document.getElementById('ingredients-modal').classList.remove('hidden');
+        }
+
+        function closeIngredients() {
+            document.getElementById('ingredients-modal').classList.add('hidden');
+        }
+
+        // 6. Armador de Bolsa de Yute (3 espacios)
+        let kitSlots = ['carbon', 'arroz', 'avena'];
+
+        function renderKitSlots() {
+            const container = document.getElementById('kit-slots-container');
+            const filled = kitSlots.filter(s => s !== null).length;
+
+            // Actualizar contador y barra
+            const counter = document.getElementById('kit-counter');
+            const bar = document.getElementById('kit-progress-bar');
+            if (counter) counter.textContent = `${filled} de 3 elegidos`;
+            if (bar) bar.style.width = `${(filled / 3) * 100}%`;
+
+            container.innerHTML = [0, 1, 2].map(idx => {
+                const key = kitSlots[idx];
+                if (!key) {
+                    return `
+                        <div class="border-2 border-dashed border-white/15 rounded-2xl p-3 text-center flex flex-col items-center justify-center min-h-[100px] bg-white/5">
+                            <span class="text-2xl opacity-30">+</span>
+                            <span class="text-[10px] font-semibold text-dermura-linen/40 mt-1">Jabón ${idx + 1}</span>
+                        </div>
+                    `;
+                }
+                const shape = currentShapes[key];
+                const bgColors = { carbon: '#23211F', arroz: '#EFE9DD', avena: '#DFD2BC' };
+                return `
+                    <div class="border border-dermura-terracotta/40 rounded-2xl p-2.5 text-center bg-white/10 relative flex flex-col items-center gap-1.5 min-h-[100px] justify-center">
+                        <button onclick="removeKitSlot(${idx})" class="absolute top-1.5 right-1.5 w-5 h-5 rounded-full bg-white/10 hover:bg-dermura-terracotta text-[10px] font-bold text-white transition-colors">✕</button>
+                        <div class="w-10 h-10 rounded-xl overflow-hidden border border-white/10" style="background:${bgColors[key]}">
+                            <img src="${realProductPhotos[key][shape]}" alt="${key}" onerror="this.parentElement.innerHTML = getSoapMoldSVG('${key}','${shape}',true)" class="w-full h-full object-cover">
+                        </div>
+                        <span class="font-serif font-bold text-xs text-white">${shortNames[key]}</span>
+                        <span class="text-[10px] text-dermura-linen/50">${shape}</span>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        function addKitSlot(key) {
+            const emptyIdx = kitSlots.findIndex(s => s === null);
+            if (emptyIdx === -1) {
+                showToast('Tu bolsa ya tiene los 3 jabones. Quita uno si deseas cambiarlo.');
+                return;
+            }
+            kitSlots[emptyIdx] = key;
+            renderKitSlots();
+        }
+
+        function removeKitSlot(idx) {
+            kitSlots[idx] = null;
+            renderKitSlots();
+        }
+
+        function clearKitSlots() {
+            kitSlots = [null, null, null];
+            renderKitSlots();
+        }
+
+        function addKitToCart() {
+            if (kitSlots.includes(null)) {
+                showToast('Completa los 3 espacios de tu Bolsa de Yute.');
+                return;
+            }
+            const summary = kitSlots.map(k => `${shortNames[k]} (${currentShapes[k]})`).join(', ');
+            const noteEl = document.getElementById('kit-note');
+            const note = noteEl ? noteEl.value.trim() : '';
+            const label = `Kit Bolsa de Yute: ${summary}${note ? ` • Tarjeta: "${note}"` : ''}`;
+            addToCart(label, 48000, kitSlots[0], currentShapes[kitSlots[0]]);
+        }
+
+        // 7. Carrito y Pasarelas de Pago
+        let cart = [];
+        let selectedGateway = 'epayco';
+        let selectedEpaycoSub = 'Tarjeta Crédito/Débito';
+
+        function formatCOP(val) {
+            return '$' + val.toLocaleString('es-CO') + ' COP';
+        }
+
+        function addToCart(name, price, key = 'avena', shape = 'Flor') {
+            const existing = cart.find(item => item.name === name);
+            if (existing) existing.qty += 1;
+            else cart.push({ name, price, qty: 1, key, shape });
+            updateCartUI();
+            showToast('Agregado al carrito');
+        }
+
+        function changeQty(idx, delta) {
+            cart[idx].qty += delta;
+            if (cart[idx].qty <= 0) cart.splice(idx, 1);
+            updateCartUI();
+        }
+
+        function updateCartUI() {
+            const count = cart.reduce((acc, i) => acc + i.qty, 0);
+            const total = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
+
+            document.getElementById('cart-count').textContent = count;
+            document.getElementById('cart-total').textContent = formatCOP(total);
+
+            const remaining = Math.max(0, 50000 - total);
+            document.getElementById('shipping-bar-text').textContent = remaining === 0
+                ? '¡Tienes Envío Gratis a toda Colombia!'
+                : `Agrega ${formatCOP(remaining)} para Envío Gratis`;
+
+            const cuotAddi = Math.round(total / 3);
+            document.getElementById('addi-installment-text').textContent = total > 0
+                ? `3 cuotas de ${formatCOP(cuotAddi)} sin interés con tu cédula.`
+                : '3 cuotas sin interés con tu cédula y WhatsApp.';
+
+            const list = document.getElementById('cart-items-list');
+            if (cart.length === 0) {
+                list.innerHTML = `<p class="text-center text-xs text-dermura-olive py-12">Tu carrito está vacío. Elige tus jabones favoritos.</p>`;
+                return;
+            }
+
+            list.innerHTML = cart.map((item, idx) => `
+                <div class="bg-white border border-dermura-border rounded-2xl p-3.5 flex items-center justify-between gap-3">
+                    <div class="flex items-center gap-3 min-w-0">
+                        ${getProductMediaHTML(item.key || 'avena', item.shape || 'Flor', true)}
+                        <div class="min-w-0">
+                            <p class="text-xs font-semibold text-dermura-obsidian leading-snug line-clamp-2">${item.name}</p>
+                            <span class="text-xs font-bold text-dermura-terracottaDark block mt-1">${formatCOP(item.price * item.qty)}</span>
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 shrink-0">
+                        <button onclick="changeQty(${idx}, -1)" class="w-7 h-7 rounded-lg bg-dermura-jute font-bold text-xs">−</button>
+                        <span class="text-xs font-bold w-4 text-center">${item.qty}</span>
+                        <button onclick="changeQty(${idx}, 1)" class="w-7 h-7 rounded-lg bg-dermura-jute font-bold text-xs">+</button>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function toggleCart() {
+            const drawer = document.getElementById('cart-drawer');
+            drawer.classList.toggle('hidden');
+            if (!drawer.classList.contains('hidden')) {
+                backToCartStep();
+            }
+        }
+
+        function goToCheckoutStep() {
+            if (cart.length === 0) {
+                showToast('Agrega al menos un producto para continuar.');
+                return;
+            }
+            const stepCart = document.getElementById('step-cart');
+            const stepCheckout = document.getElementById('step-checkout');
+
+            if (!stepCart.classList.contains('hidden')) {
+                stepCart.classList.add('hidden');
+                stepCheckout.classList.remove('hidden');
+                document.getElementById('drawer-title').textContent = 'Finalizar Compra';
+                document.getElementById('btn-checkout-action').textContent = 'Pagar Ahora';
+            } else {
+                processOrder();
+            }
+        }
+
+        function backToCartStep() {
+            document.getElementById('step-cart').classList.remove('hidden');
+            document.getElementById('step-checkout').classList.add('hidden');
+            document.getElementById('step-success').classList.add('hidden');
+            document.getElementById('cart-footer').classList.remove('hidden');
+            document.getElementById('drawer-title').textContent = 'Tu Carrito';
+            document.getElementById('btn-checkout-action').textContent = 'Continuar al Pago';
+        }
+
+        function selectGateway(gw) {
+            selectedGateway = gw;
+            ['epayco', 'addi', 'sistecredito'].forEach(id => {
+                const el = document.getElementById(`gw-${id}`);
+                if (id === gw) {
+                    el.classList.remove('border', 'border-dermura-border');
+                    el.classList.add('border-2', 'border-dermura-terracotta');
+                } else {
+                    el.classList.remove('border-2', 'border-dermura-terracotta');
+                    el.classList.add('border', 'border-dermura-border');
+                }
+            });
+            document.getElementById('epayco-suboptions').classList.toggle('hidden', gw !== 'epayco');
+            document.getElementById('epayco-extra').classList.toggle('hidden', gw !== 'epayco');
+        }
+
+        function selectEpaycoSub(sub) {
+            selectedEpaycoSub = sub;
+            document.querySelectorAll('.ep-sub').forEach(btn => {
+                const match = (sub.includes('Tarjeta') && btn.textContent === 'Tarjeta') ||
+                              (sub.includes('PSE') && btn.textContent === 'PSE') ||
+                              (sub.includes('Efecty') && btn.textContent === 'Efectivo');
+                btn.className = match
+                    ? 'ep-sub px-2 py-2 rounded-lg text-[11px] font-semibold bg-dermura-obsidian text-white'
+                    : 'ep-sub px-2 py-2 rounded-lg text-[11px] font-semibold bg-dermura-jute text-dermura-earth';
+            });
+            const extra = document.getElementById('epayco-extra');
+            if (sub.includes('Tarjeta')) extra.textContent = 'Acepta Visa, Mastercard, American Express y Diners.';
+            else if (sub.includes('PSE')) extra.textContent = 'Transferencia inmediata desde Bancolombia, Nequi, Davivienda y todos los bancos.';
+            else extra.textContent = 'Genera código PIN automático para pagar en efectivo en Efecty, Baloto o Gana.';
+        }
+
+        function processOrder() {
+            const name = document.getElementById('chk-name').value.trim();
+            const city = document.getElementById('chk-city').value.trim();
+            const phone = document.getElementById('chk-phone').value.trim();
+            const address = document.getElementById('chk-address').value.trim();
+
+            if (!name || !city || !phone || !address) {
+                showToast('Completa tus datos de envío en Colombia para continuar.');
+                return;
+            }
+
+            const total = cart.reduce((acc, i) => acc + (i.price * i.qty), 0);
+            const methodLabel = selectedGateway === 'epayco'
+                ? `ePayco (${selectedEpaycoSub})`
+                : selectedGateway === 'addi' ? 'Addi (Cuotas sin interés)' : 'Sistecrédito';
+
+            document.getElementById('step-checkout').classList.add('hidden');
+            document.getElementById('cart-footer').classList.add('hidden');
+            document.getElementById('step-success').classList.remove('hidden');
+            document.getElementById('drawer-title').textContent = 'Orden Registrada';
+
+            document.getElementById('success-summary').innerHTML = `
+                Gracias <strong>${name}</strong>. Tu pedido por <strong>${formatCOP(total)}</strong> será despachado a <strong>${address}, ${city}</strong>.<br>
+                Medio seleccionado: <strong>${methodLabel}</strong>.
+            `;
+
+            const pinBox = document.getElementById('success-pin-box');
+            if (selectedGateway === 'epayco' && selectedEpaycoSub.includes('Efecty')) {
+                const pin = Math.floor(100000000 + Math.random() * 900000000);
+                pinBox.classList.remove('hidden');
+                pinBox.innerHTML = `<strong>Convenio ePayco Efectivo:</strong> 112233<br><strong>PIN de Pago:</strong> ${pin}`;
+            } else {
+                pinBox.classList.add('hidden');
+            }
+        }
+
+        function resetAfterOrder() {
+            cart = [];
+            updateCartUI();
+            toggleCart();
+        }
+
+        function showToast(msg) {
+            const t = document.getElementById('toast');
+            t.textContent = msg;
+            t.classList.remove('hidden');
+            clearTimeout(window.toastTimer);
+            window.toastTimer = setTimeout(() => t.classList.add('hidden'), 2600);
+        }
+
+        // Inicialización al cargar
+        renderProductGrid();
+        updateCartUI();
+
+        // Contador de caracteres en dedicatoria
+        const kitNoteEl = document.getElementById('kit-note');
+        const kitNoteCount = document.getElementById('kit-note-count');
+        if (kitNoteEl && kitNoteCount) {
+            kitNoteEl.addEventListener('input', () => {
+                kitNoteCount.textContent = `${kitNoteEl.value.length}/80`;
+            });
+        }
+    </script>
+</body>
+</html>
